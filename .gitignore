@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and generated model artifacts
+data/
+outputs/
+*.keras
+*.h5
+*.tflite
+*.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
