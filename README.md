@@ -1,3 +1,5 @@
+[![Validate notebooks](https://github.com/Praveenchand2003/Flood-Damage-Classification-Framework/actions/workflows/validate-notebooks.yml/badge.svg)](https://github.com/Praveenchand2003/Flood-Damage-Classification-Framework/actions/workflows/validate-notebooks.yml)
+
 # Flood Damage Classification Framework
 
 An image-classification project comparing a custom Convolutional Neural Network (CNN) with MobileNetV2 transfer learning for binary flood-image classification.
@@ -66,3 +68,7 @@ This is an experimental image-classification prototype, not a validated operatio
 ## Author
 
 **Praveen Chand Somarouthu**
+
+## Notebook validation
+
+Run `python scripts/validate_notebooks.py` to check notebook JSON and Python cell syntax locally. GitHub Actions runs the same check on pushes and pull requests.
