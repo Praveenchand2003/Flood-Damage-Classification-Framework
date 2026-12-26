@@ -1,67 +1,65 @@
-# Flood-Damage-Classification-Framework
+# Flood Damage Classification Framework
+
+An image-classification project exploring deep-learning approaches for categorising flood-related damage images. The notebook documents image preprocessing, augmentation, model training, and evaluation.
+
+## Project workflow
+
+The existing notebook describes the following workflow:
+
+1. Load the flood-classification image dataset.
+2. Preprocess images and prepare labels.
+3. Apply data augmentation.
+4. Train a custom Convolutional Neural Network (CNN).
+5. Train a MobileNetV2 transfer-learning model.
+6. Evaluate model performance using accuracy/loss curves, confusion matrices, and classification reports.
 
 ## Dataset
 
-Dataset Link:
+The project uses the [Flood Classification Dataset on Kaggle](https://www.kaggle.com/datasets/dhawalsrivastava2583/flood-classification-dataset).
 
-https://www.kaggle.com/datasets/dhawalsrivastava2583/flood-classification-dataset
+Download the dataset and attach it to your Kaggle Notebook, or configure the notebook's data path for your local environment. Check the notebook for the exact expected folder layout and class names.
 
-## Requirements
+## Repository contents
 
-Install the following libraries:
+- `flood-damage-classification-framework-ipynb.ipynb` — main experiment notebook.
+- `requirements.txt` — Python package dependencies.
+
+## Setup
+
+Python 3.10 or newer is recommended. Create and activate a virtual environment:
 
 ```bash
-pip install tensorflow numpy pandas matplotlib seaborn scikit-learn
+python -m venv .venv
 ```
 
-## How to Run
+- Windows: `.venv\\Scripts\\activate`
+- macOS/Linux: `source .venv/bin/activate`
 
-### Step 1
+Install the dependencies:
 
-Download the dataset from Kaggle.
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 
-### Step 2
+Launch Jupyter:
 
-Open the notebook:
+```bash
+jupyter lab
+```
 
-Flood_Damage_Classification_Framework.ipynb
+Open `flood-damage-classification-framework-ipynb.ipynb` and run the cells in order. If you use Kaggle, attach the dataset and enable a GPU accelerator if available. A GPU is optional but can reduce training time.
 
-### Step 3
+## Evaluation and reporting
 
-Add the Flood Classification Dataset to the Kaggle Notebook.
+The notebook includes code for accuracy/loss curves, confusion matrices, and classification reports. Add the final verified metrics here after running the notebook. Do not report an accuracy figure unless it is reproducible from the saved experiment.
 
-### Step 4
+For a meaningful model comparison, use the same train/validation/test split for both models and report per-class precision, recall, and F1-score in addition to accuracy.
 
-Enable GPU:
+## Limitations
 
-Settings → Accelerator → GPU
-
-### Step 5
-
-Run all notebook cells from top to bottom.
-
-### Step 6
-
-The notebook will:
-
-* Load the dataset
-* Preprocess images
-* Apply data augmentation
-* Train a Custom CNN model
-* Train a MobileNetV2 Transfer Learning model
-* Generate accuracy and loss curves
-* Generate confusion matrices
-* Generate classification reports
-* Evaluate model performance
-
-### Step 7
-
-Review the final results and generated figures.
+This repository currently documents a notebook workflow rather than a deployed prediction service. Performance depends on dataset quality, class balance, image preprocessing, and the evaluation split. Predictions should not be treated as a substitute for professional flood-damage assessment.
 
 ## Author
 
-Praveenchand Somarouthu
-
-MSc Data Science
-
-University of Europe for Applied Sciences
+**Praveen Chand Somarouthu**
